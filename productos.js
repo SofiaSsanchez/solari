@@ -87,10 +87,10 @@ const PRODUCTS = [
 {"id":"col18","cat":"collares","n":"Collar camafeo negro de polilla","p":22000,"s":1,"v":1796407866368,"fotos":["col18_mx9avi8jrx.jpg","col18_mx9avk5c5p.jpg"]},
 {"id":"col19","cat":"collares","n":"Collar cruz con piedra roja","p":17000,"s":2,"v":1796403808908,"fotos":["col19_mx98g69wts.jpg"]},
 {"id":"col20","cat":"collares","n":"Collar murciélago rojo con cadenas","p":17000,"s":2,"v":1796403853472,"fotos":["col20_mx98h4b43e.jpg"]},
-{"id":"pie01","cat":"piedras","n":"Collar de perlas con cruz","p":8000,"s":1},
-{"id":"pie02","cat":"piedras","n":"Collar de perlas con Saturno","p":8000,"s":1},
-{"id":"pie03","cat":"piedras","n":"Rosario negro con pentagrama y púa","p":14000,"s":1},
-{"id":"pie04","cat":"piedras","n":"Rosario rojo con cruces","p":5000,"s":0},
+{"id":"pie01","cat":"piedras","n":"Collar de perlas con cruz","p":8000,"s":1,"v":1796408958596,"fotos":["pie01_mx9biknnir.jpg"]},
+{"id":"pie02","cat":"piedras","n":"Collar de perlas con Saturno","p":8000,"s":1,"v":1796408928301,"fotos":["pie02_mx9bhx0kpm.jpg"]},
+{"id":"pie03","cat":"piedras","n":"Rosario negro con pentagrama y púa","p":14000,"s":1,"v":1796408939600,"fotos":["pie03_mx9bi70jml.jpg"]},
+{"id":"pie04","cat":"piedras","n":"Rosario rojo con cruces","p":5000,"s":0,"off":true},
 {"id":"aro01","cat":"aros","n":"Aros fantasmitas blancos","p":null,"s":0,"off":true},
 {"id":"aro02","cat":"aros","n":"Aros fantasmitas enojados","p":5000,"s":1},
 {"id":"aro03","cat":"aros","n":"Aros calabazas","p":null,"s":0,"off":true},
@@ -211,7 +211,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
