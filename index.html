@@ -249,7 +249,7 @@ function drawNav(){
   const cur=(all.find(a=>a[0]===cat)||all[0])[1];
   nav.innerHTML=`<button class="bg" id="bg" aria-expanded="false" aria-controls="links"><span class="ic"></span><span class="cur">${cur}</span><span class="car">▼</span></button>
   <div class="links" id="links">${all.map(([k,t])=>`<button class="chip ${cat===k?"on":""}" data-c="${k}">${t}</button>`).join("")}</div>`;
-  $("#links").onclick=e=>{ const c=e.target.dataset.c; if(c){cat=c; menuOpen=false; draw(); scrollTo({top:0});} };
+  $("#links").onclick=e=>{ const c=e.target.dataset.c; if(c) go(c); };
   $("#bg").onclick=()=>{ menuOpen=!menuOpen; fitNav(); };
   fitNav();
 }
@@ -274,7 +274,7 @@ function card(p){
   ${out?`<button class="btn" disabled>Agotado</button>`: q?`<div class="qty"><button onclick="setQ('${p.id}',-1)">−</button><span>${q}</span><button onclick="setQ('${p.id}',1)" ${q>=p.s?"disabled":""}>+</button></div>`:`<button class="btn" onclick="setQ('${p.id}',1)">Agregar</button>`}
   </div></div>`;
 }
-function go(k){ cat=k; menuOpen=false; draw(); scrollTo({top:0}); }
+function go(k){ cat=k; menuOpen=false; if(location.hash!=="#"+k) history.pushState({c:k},"","#"+k); draw(); scrollTo({top:0}); }
 function home(){
   const pagos=PAGOS.map(o=>o.n).join(", ");
   const pasos=[
@@ -500,6 +500,14 @@ $("#fwa").href="https://wa.me/"+WHATSAPP;
   document.addEventListener("mouseenter",()=>{ if(ready) R.classList.add("hc"); });
   (function f(){ rx+=(mx-rx)*.16; ry+=(my-ry)*.16; r.style.transform="translate("+rx+"px,"+ry+"px)"; requestAnimationFrame(f); })();
 })();
+/* ---- botones atrás/adelante del navegador ---- */
+{
+  const ok=k=>k==="inicio"||k==="todo"||CATS.some(c=>c.k===k);
+  const desdeUrl=()=>{ let k=""; try{ k=decodeURIComponent(location.hash.slice(1)); }catch(e){} return ok(k)?k:"inicio"; };
+  cat=desdeUrl();
+  history.replaceState({c:cat},"");
+  addEventListener("popstate",()=>{ cat=desdeUrl(); menuOpen=false; draw(); scrollTo({top:0}); });
+}
 draw();
 </script>
  <script src="cierre.js"></script>
