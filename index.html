@@ -456,7 +456,7 @@ $("#fwa").href="https://wa.me/"+WHATSAPP;
   const e=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const y=new Date().getFullYear(), anio=(LEGAL.desde&&LEGAL.desde<y)?LEGAL.desde+"–"+y:y;
   const wa=t=>"https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(t);
-  const arrep=wa("¡Hola! Quisiera hacer una devolución de mi compra por una falla o daño. Te paso mis datos:\nNombre y apellido: \nN° de pedido / fecha de compra: \nProducto/s: \n¡Gracias!");
+  const arrep=wa("¡Hola! Quisiera hacer una devolución de mi compra por una falla o daño. Te paso mis datos:\nNombre y apellido: \nN° de pedido / fecha de compra: \nProducto/s: \nFalla o daño encontrado: \n¡Gracias!");
   const sena=(typeof SENA!=="undefined"&&SENA>0)?"Para reservar el pedido se abona una seña del "+SENA+"%. ":"";
   const envio=(typeof ENVIO_CLIENTE!=="undefined"&&ENVIO_CLIENTE)?e(ENVIO_CLIENTE)+" ":"";
   box.innerHTML=
