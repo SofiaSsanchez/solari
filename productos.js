@@ -55,24 +55,24 @@ const PRODUCTS = [
 {"id":"cho06","cat":"chockers","n":"Choker araña","p":8000,"s":1},
 {"id":"cho07","cat":"chockers","n":"Choker telaraña","p":8000,"s":1},
 {"id":"cho01","cat":"chockers","n":"Choker cruz gótica roja","p":8000,"s":1,"v":1796402373683},
-{"id":"cad06","cat":"cadenitas","n":"Cadenita cruz filigrana piedra negra","p":11000,"s":2,"v":1796402635605,"fotos":["cad06_mx97r0eg9y.jpg"]},
-{"id":"cad01","cat":"cadenitas","n":"Cadenita corazón de espinas rojo","p":11000,"s":3,"v":1796402577486,"fotos":["cad01_mx97pstwf1.jpg"]},
-{"id":"cad02","cat":"cadenitas","n":"Cadenita cruz gótica roja","p":11000,"s":2,"v":1796402589851,"fotos":["cad02_mx97q24b3q.jpg"]},
-{"id":"cad03","cat":"cadenitas","n":"Cadenita murciélago grande","p":11000,"s":3,"v":1796402600379,"fotos":["cad03_mx97qbhsgb.jpg"]},
-{"id":"cad04","cat":"cadenitas","n":"Cadenita cruz roja uniforme","p":11000,"s":1,"v":1796402616266,"fotos":["cad04_mx97qle7el.jpg"]},
-{"id":"cad05","cat":"cadenitas","n":"Cadenita cruz filigrana piedra roja","p":11000,"s":2,"v":1796402624830,"fotos":["cad05_mx97qsltwk.jpg"]},
-{"id":"cad07","cat":"cadenitas","n":"Cadenita corazón negro con rayos","p":11000,"s":5,"v":1796402644346,"fotos":["cad07_mx97r6pz7e.jpg"]},
-{"id":"cad08","cat":"cadenitas","n":"Cadenita corazón rojo con rayos","p":11000,"s":4,"v":1796402653078,"fotos":["cad08_mx97rdr09t.jpg"]},
-{"id":"cad09","cat":"cadenitas","n":"Cadenita corazón rojo con púas","p":11000,"s":3,"v":1796402660881,"fotos":["cad09_mx97rkf63p.jpg"]},
-{"id":"cad10","cat":"cadenitas","n":"Cadenita corazón bordó con alitas","p":11000,"s":2,"v":1796402712449,"fotos":["cad10_mx97ss4lmf.jpg"]},
-{"id":"cad11","cat":"cadenitas","n":"Cadenita corazón blanco con alitas negras","p":11000,"s":1,"desc":"Cadena de aleación esmaltada.","v":1796402731567,"fotos":["cad11_mx97t754e1.jpg"]},
-{"id":"cad12","cat":"cadenitas","n":"Cadenita corazón negro con alitas negras","p":11000,"s":1,"desc":"Cadena de aleación esmaltada.","v":1796402751667,"fotos":["cad12_mx97tm7vu9.jpg"]},
+{"id":"cad06","cat":"cadenitas","n":"Cadenita cruz filigrana piedra negra","p":11000,"s":2,"v":1796402635605},
+{"id":"cad01","cat":"cadenitas","n":"Cadenita corazón de espinas rojo","p":11000,"s":3,"v":1796402577486},
+{"id":"cad02","cat":"cadenitas","n":"Cadenita cruz gótica roja","p":11000,"s":2,"v":1796402589851},
+{"id":"cad03","cat":"cadenitas","n":"Cadenita murciélago grande","p":11000,"s":3,"v":1796402600379},
+{"id":"cad04","cat":"cadenitas","n":"Cadenita cruz roja uniforme","p":11000,"s":1,"v":1796402616266},
+{"id":"cad05","cat":"cadenitas","n":"Cadenita cruz filigrana piedra roja","p":11000,"s":2,"v":1796402624830},
+{"id":"cad07","cat":"cadenitas","n":"Cadenita corazón negro con rayos","p":11000,"s":5,"v":1796402644346},
+{"id":"cad08","cat":"cadenitas","n":"Cadenita corazón rojo con rayos","p":11000,"s":4,"v":1796402653078},
+{"id":"cad09","cat":"cadenitas","n":"Cadenita corazón rojo con púas","p":11000,"s":3,"v":1796402660881},
+{"id":"cad10","cat":"cadenitas","n":"Cadenita corazón bordó con alitas","p":11000,"s":2,"v":1796402712449},
+{"id":"cad11","cat":"cadenitas","n":"Cadenita corazón blanco con alitas negras","p":11000,"s":1,"desc":"Cadena de aleación esmaltada.","v":1796402731567},
+{"id":"cad12","cat":"cadenitas","n":"Cadenita corazón negro con alitas negras","p":11000,"s":1,"desc":"Cadena de aleación esmaltada.","v":1796402751667},
 {"id":"cad13","cat":"cadenitas","n":"Cadenita murciélago rojo","p":11000,"s":1,"v":1796415898815},
 {"id":"cad14","cat":"cadenitas","n":"Cadenita murciélago negro","p":11000,"s":1,"v":1796415903024},
 {"id":"cad15","cat":"cadenitas","n":"Cadenita polilla","p":11000,"s":3,"v":1796415907985},
-{"id":"cad16","cat":"cadenitas","n":"Cadenita cruz filigrana","p":11000,"s":2,"fotos":["cad16_mx97wpvxle.jpg"],"v":1796415913065},
+{"id":"cad16","cat":"cadenitas","n":"Cadenita cruz filigrana","p":11000,"s":2,"v":1796415913065},
 {"id":"cad17","cat":"cadenitas","n":"Cadenita estrella con corazón negro","p":11000,"s":5,"v":1796415916802},
-{"id":"cad18","cat":"cadenitas","n":"Cadenita estrella con corazón rojo","p":11000,"s":3,"fotos":["cad18_mx97x4h2i4.jpg"],"v":1796415920149},
+{"id":"cad18","cat":"cadenitas","n":"Cadenita estrella con corazón rojo","p":11000,"s":3,"v":1796415920149},
 {"id":"cad19","cat":"cadenitas","n":"Cadenita corazón de espinas negro","p":11000,"s":4,"v":1796415923395},
 {"id":"cad20","cat":"cadenitas","n":"Cadenita colgante catedral gótica","p":11000,"s":3,"v":1796415927272},
 {"id":"col20","cat":"collares","n":"Collar murciélago rojo con cadenas","p":null,"s":2,"v":1796403853472,"fotos":["col20_mx98h4b43e.jpg"]},
@@ -223,7 +223,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
