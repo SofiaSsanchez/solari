@@ -61,8 +61,8 @@ body.locked .bt,body.locked #app{display:none!important}
  <div id="msg"></div>
  <div id="conn"></div>
  <div id="app" style="display:none">
-  <div class="tabs"><button data-t="prod" class="on">Productos</button><button data-t="aj">Ajustes</button></div>
-  <div id="vp"></div><div id="va" style="display:none"></div>
+  <div class="tabs"><button data-t="prod" class="on">Productos</button><button data-t="aj">Ajustes</button><button data-t="ped">Pedidos</button></div>
+  <div id="vp"></div><div id="va" style="display:none"></div><div id="vo" style="display:none"></div>
  </div>
 </div>
 <input type="file" id="fi" accept="image/*" multiple hidden>
@@ -159,7 +159,7 @@ async function tryUnlock(){
 async function load(){
   try{
     base=dec((await gh("productos.js")).content);
-    D=parse(base);$("#app").style.display="";render();
+    D=parse(base);$("#app").style.display="";render();loadPed();
   }catch(e){msg(errText(e),true);}
 }
 
@@ -310,12 +310,54 @@ $("#bdl").onclick=()=>{
 };
 
 /* ---------- pestañas ---------- */
+/* ---------- pedidos entregados (se guardan en pedidos.json) ---------- */
+let P=[], pSha=null;
+async function loadPed(){
+  try{const f=await gh("pedidos.json",{soft:1});if(f){P=JSON.parse(dec(f.content));pSha=f.sha;}else{P=[];pSha=null;}}catch(e){P=[];msg(errText(e),true);}
+  drawPed();
+}
+async function savePed(m){
+  const r=await gh("pedidos.json",{method:"PUT",body:{message:m,content:enc(JSON.stringify(P,null,1)),...(pSha?{sha:pSha}:{})}});
+  pSha=r.content.sha;
+}
+function drawPed(){
+  const hoy=new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);
+  const tot=P.reduce((a,x)=>a+(+x.t||0),0), $$=n=>"$"+(+n||0).toLocaleString("es-AR");
+  const list=[...P].sort((a,b)=>(b.f||"").localeCompare(a.f||"")||b.n.localeCompare(a.n));
+  $("#vo").innerHTML=`<div class="box"><h3>Registrar pedido entregado</h3>
+  <p style="margin:6px 0 0;color:var(--mut);font-size:12px">Cargalo cuando el producto ya se entregó, con el N° de pedido del mensaje de WhatsApp. No escribas nombres, direcciones ni teléfonos: este archivo es público.</p>
+  <div class="g2"><div><label>N° de pedido</label><input id="pn" placeholder="SOL-261204-K7M2"></div>
+  <div><label>Fecha de entrega</label><input id="pf" type="date" value="${hoy}"></div>
+  <div><label>Total cobrado ($)</label><input id="pt" type="number" min="0" inputmode="numeric"></div></div>
+  <label>Detalle (productos)</label><input id="pd" placeholder="Ej: Choker luna creciente + aros">
+  <br><br><button class="p" id="pok">Registrar</button></div>
+  <div class="box"><h3>Historial · ${P.length} entregado${P.length===1?"":"s"}</h3>
+  <p style="margin:6px 0 12px;color:var(--mut)">Total cobrado: <b style="color:var(--g2)">${$$(tot)}</b></p>
+  ${list.length?list.map(x=>`<div class="it" style="grid-template-columns:1fr auto"><div><b style="color:var(--g2)">${esc(x.n)}</b> · ${esc(x.f)}<br>${esc(x.d||"")}<br>${$$(x.t)}</div><div><button class="mini del" data-pdel="${esc(x.n)}" style="margin:0">Borrar</button></div></div>`).join(""):'<p style="color:var(--mut);margin:0">Todavía no hay pedidos entregados.</p>'}</div>`;
+  $("#pok").onclick=async()=>{
+    const n=$("#pn").value.trim().toUpperCase(),f=$("#pf").value,t=+$("#pt").value||0,d=$("#pd").value.trim();
+    if(!cfg) return msg("Primero conectá tu repositorio (arriba).",true);
+    if(!n) return msg("Poné el N° de pedido.",true);
+    if(P.some(x=>x.n===n)) return msg("Ese N° de pedido ya está en el historial.",true);
+    P.push({n,f,d,t});
+    try{await savePed("Admin: pedido "+n+" entregado");msg("Pedido "+n+" registrado ✓");}catch(e){P.pop();msg(errText(e),true);}
+    drawPed();
+  };
+  document.querySelectorAll("[data-pdel]").forEach(b=>b.onclick=async()=>{
+    const n=b.dataset.pdel; if(!confirm("¿Borrar el pedido "+n+" del historial?")) return;
+    const bak=P; P=P.filter(x=>x.n!==n);
+    try{await savePed("Admin: borra pedido "+n);msg("Pedido borrado.");}catch(e){P=bak;msg(errText(e),true);}
+    drawPed();
+  });
+}
+ 
 function drawSt(){const b=$("#bst");if(!D)return;b.style.display="";b.textContent=D.TIENDA?"● Tienda abierta":"● Tienda cerrada";b.style.color=b.style.borderColor=D.TIENDA?"#7bc48a":"#e0796b";}
 $("#bst").onclick=()=>{D.TIENDA=!D.TIENDA;setDirty(true);drawSt();drawAj();msg(D.TIENDA?'La tienda quedará ABIERTA. Tocá "Guardar cambios" para aplicarlo.':'La tienda quedará CERRADA. Tocá "Guardar cambios" para aplicarlo.');};
 function render(){drawProd();drawAj();drawSt();}
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
   document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x===b));
   $("#vp").style.display=b.dataset.t==="prod"?"":"none";$("#va").style.display=b.dataset.t==="aj"?"":"none";
+ $("#vo").style.display=b.dataset.t==="ped"?"":"none";
 });
 addEventListener("beforeunload",e=>{if(dirty||Object.keys(uploads).length){e.preventDefault();e.returnValue="";}});
 drawConn();
