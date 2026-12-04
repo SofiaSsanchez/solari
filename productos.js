@@ -77,10 +77,10 @@ const PRODUCTS = [
 {"id":"col08","cat":"collares","n":"Collar rosas con cadenas","p":17000,"s":8,"v":1796403222638,"fotos":["col08_mx983p092d.jpg","col08_mx983xr375.jpg"]},
 {"id":"col09","cat":"collares","n":"Collar corazón violeta con cruz y púas","p":17000,"s":1,"v":1796403322710,"fotos":["col09_mx985usaxq.jpg"]},
 {"id":"col10","cat":"collares","n":"Collar araña con piedra roja","p":17000,"s":1,"v":1796403367776,"fotos":["col10_mx9879ixiu.jpg"]},
-{"id":"col11","cat":"collares","n":"Collar de gotas rojas","p":17000,"s":3,"v":1796403411741,"fotos":["col11_mx987obcgw.jpg"]},
+{"id":"col11","cat":"collares","n":"Collar fino de gotas rojas","p":17000,"s":3,"v":1796403411741,"fotos":["col11_mx987obcgw.jpg"]},
 {"id":"col12","cat":"collares","n":"Collar con púas y cadenas","p":20000,"s":1,"v":1796403426428,"fotos":["col12_mx987zaamw.jpg"]},
 {"id":"col13","cat":"collares","n":"Collarcorazón rojo oscuro con alitas","p":17000,"s":2,"v":1796403442585,"fotos":["col13_mx988gyl3y.jpg"]},
-{"id":"col14","cat":"collares","n":"Collar cruz roja con perlas negras","p":17000,"s":1,"v":1796403686572,"fotos":["col14_mx98dnugl2.jpg"]},
+{"id":"col14","cat":"collares","n":"Collar cruz roja con perlas negras","p":17000,"s":1,"v":1796403686572,"fotos":["col14_mx98dnugl2.jpg","col14_mx9b367v2t.jpg","col14_mx9b3bbe14.jpg"]},
 {"id":"col15","cat":"collares","n":"Collar corazón rojo con alitas","p":17000,"s":1,"v":1796403515558,"fotos":["col15_mx989vzgps.jpg"]},
 {"id":"col16","cat":"collares","n":"Collar corazón con alitas y gotas","p":17000,"s":1,"v":1796403625362,"fotos":["col16_mx98cacs28.jpg"]},
 {"id":"col17","cat":"collares","n":"Collar polilla","p":17000,"s":2},
@@ -158,7 +158,8 @@ const PRODUCTS = [
 {"id":"col24","cat":"collares","n":"Collar corazón negro con perlas","p":17000,"s":3,"v":1796404700739,"fotos":["col24_mx98zglhcv.jpg","col24_mx993mb70u.jpg"]},
 {"id":"col25","cat":"collares","n":"Collar cruz sangrienta","p":17000,"s":2,"v":1796408020040,"fotos":["col25_mx9ayis9as.jpg","col25_mx9aylgxwb.jpg","col25_mx9ayn43xh.jpg"]},
 {"id":"col26","cat":"collares","n":"Collar vampiro","p":22000,"s":2,"v":1796408109450},
-{"id":"col27","cat":"collares","n":"Collar espinas","p":17000,"s":1,"v":1796408169258,"fotos":["col27_mx9b1wsocj.jpg","col27_mx9b2ap53c.jpg"]}
+{"id":"col27","cat":"collares","n":"Collar espinas","p":17000,"s":1,"v":1796408169258,"fotos":["col27_mx9b1wsocj.jpg","col27_mx9b2ap53c.jpg"]},
+{"id":"col28","cat":"collares","n":"Collar grueso de gotas rojas","p":17000,"s":1,"v":1796408292620,"fotos":["col28_mx9b4eqm6x.jpg"]}
 ];
 /* ============================================= */
 const CATS = [
@@ -210,7 +211,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
