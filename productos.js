@@ -10,7 +10,7 @@ const ENTREGAS = [
   {n:"Envío a domicilio",  msg:"Elijo que me lo envíes", pide:"Dirección y localidad"},
   {n:"Punto de entrega",   msg:"Elijo la entrega en un punto de entrega"}
 ];
-const DESC_EFECTIVO = 10;   // % de descuento pagando en efectivo (poné 0 para sacarlo)
+const DESC_EFECTIVO = 0;   // % de descuento pagando en efectivo (poné 0 para sacarlo)
 const SENA = 25;             // % de seña obligatoria para reservar el pedido (poné 0 para sacarla)
 const ENVIO_CLIENTE = "Una vez finalizada la compra, se coordina por Whatsapp dependiendo del costo dado por Correo Argentino.";   // aviso sobre el envío (dejalo "" para sacarlo)
 
@@ -29,12 +29,12 @@ const PRECIO_CAT = {chockers:8000, cadenitas:11000, collares:17000, hilo:10000, 
 /* Puntos de entrega en La Plata (se muestran en el Inicio). n = nombre, d = dirección/zona, h = días y horarios (opcional).
    Si dejás la lista vacía [], la sección no se muestra. */
 const PUNTOS = [
-  {"n":"Plaza Rocha","d":"7 y 60, La Plata"},
-  {"n":"Plaza San Martin","d":"6 y 54, La Plata"},
-  {"n":"Plaza Moreno","d":"12 y 54, La Plata"},
-  {"n":"Plaza Azcuénaga","d":"19 y 44, La Plata"},
-  {"n":"Parque Alberti","d":"25 y 38, La Plata"},
-  {"n":"Estación de tren","d":"1 y 44, La Plata"}
+  {"n":"Plaza Rocha","d":"7 y 60, La Plata","h":"A coordinar"},
+  {"n":"Plaza San Martin","d":"6 y 54, La Plata","h":"A coordinar"},
+  {"n":"Plaza Moreno","d":"12 y 54, La Plata","h":"A coordinar"},
+  {"n":"Plaza Azcuénaga","d":"19 y 44, La Plata","h":"12:00 - 21:00"},
+  {"n":"Parque Alberti","d":"25 y 38, La Plata","h":"12:00 - 21:00"},
+  {"n":"Estación de tren","d":"1 y 44, La Plata","h":"10:00 - 19:00"}
 ];
  
 /* Productos: id, cat, n = nombre, p = precio propio (número; si es null usa el de la categoría), s = stock (0 = agotado), off:true = ocultar
@@ -223,7 +223,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
