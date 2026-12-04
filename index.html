@@ -337,7 +337,7 @@ function senaMsg(){
 function totalMsg(){
   const c=calc(); if(!c.sub) return "";
   const cash=PAGOS[pago].desc && c.off>0;
-  /*return (cash?` Total: ${fmt(c.cash)} (con ${DESC_EFECTIVO}% de descuento por pagar en efectivo).`:` Total: ${fmt(c.sub)}.`)+(c.sin?" Faltan confirmar los productos sin precio.":"");*/
+  return (cash?` Total: ${fmt(c.cash)} (con ${DESC_EFECTIVO}% de descuento por pagar en efectivo).`:` Total: ${fmt(c.sub)}.`)+(c.sin?" Faltan confirmar los productos sin precio.":"");
 }
 function open_(s){ step=s; $("#ov").classList.add("on"); modal(); }
 function close_(){ $("#ov").classList.remove("on"); }
