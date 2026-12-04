@@ -52,6 +52,8 @@ input[type=checkbox]{width:auto;margin:0 6px 0 0}
 @media(max-width:560px){.pt{grid-template-columns:1fr}.it{grid-template-columns:76px 1fr}.ph img{width:76px;height:76px}}
 body.locked .bt,body.locked #app{display:none!important}
 .lk a{color:var(--g2)}
+.ord{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:6px}
+.ph .ord button{margin:0;padding:6px 0;font-size:12px;letter-spacing:0}
 </style></head><body>
 <div class="bar"><h1>SOLARI · ADMIN</h1>
  <div class="bt"><button id="bst" style="display:none" title="Abrir o cerrar la tienda"></button><span class="dot" id="dot">● Cambios sin guardar</span>
@@ -168,7 +170,7 @@ function src(p){return p._src||(p.id+".jpg"+(p.v?"?v="+p.v:""));}
 function rowHtml(p){
   const cats=D.CATS.map(c=>`<option value="${c.k}" ${c.k===p.cat?"selected":""}>${esc(c.t)}</option>`).join("");
   return `<div class="it ${p.off?"off":""}" data-id="${p.id}">
-  <div class="ph"><img src="${esc(src(p))}" alt=""><button class="mini" data-a="main">Cambiar foto</button></div>
+  <div class="ph"><img src="${esc(src(p))}" alt=""><button class="mini" data-a="main">Cambiar foto</button>${fcat!=="todo"&&!q?`<div class="ord"><button class="mini" data-m="up" title="Subir">▲</button><button class="mini" data-m="down" title="Bajar">▼</button><button class="mini" data-m="top" title="Poner primero">⤒</button><button class="mini" data-m="bottom" title="Poner último">⤓</button></div>`:""}</div>
   <div class="fl">
    <label class="w">Nombre<input data-f="n" value="${esc(p.n)}"></label>
    <label>Categoría<select data-f="cat">${cats}</select></label>
@@ -194,7 +196,7 @@ function drawProd(){
    <label>Foto (obligatoria)</label><input id="nf" type="file" accept="image/*"><br><br><button class="p" id="ncreate">Crear producto</button></details></div>
   <div class="flt"><div><label style="margin-top:0">Categoría</label><select id="fc"><option value="todo">Todas</option>${catOpts}</select></div>
   <div><label style="margin-top:0">Buscar</label><input id="fq" placeholder="Nombre o código" value="${esc(q)}"></div></div>
-  <div style="color:var(--mut);font-size:12px;margin-bottom:8px">${list.length} producto(s)</div>
+  <div style="color:var(--mut);font-size:12px;margin-bottom:8px">${list.length} producto(s)${fcat==="todo"||q?" · Elegí una categoría (sin buscar) para ordenar con ▲ ▼":" · Ordená con ▲ ▼ (⤒ primero, ⤓ último) y tocá Guardar cambios"}</div>
   <div id="list">${list.map(rowHtml).join("")||'<div class="box">No hay productos con ese filtro.</div>'}</div>`;
   $("#fc").value=fcat;
   $("#fc").onchange=e=>{fcat=e.target.value;drawProd();};
@@ -235,6 +237,19 @@ $("#fi").onchange=async e=>{
   }catch(err){msg(errText(err),true);} act=null;
 };
 
+ /* ---------- ordenar productos (▲ ▼ ⤒ ⤓) ---------- */
+$("#vp").addEventListener("click",e=>{
+  const b=e.target.closest("[data-m]"); if(!b) return;
+  const id=b.closest(".it").dataset.id, p=byId(id), mv=b.dataset.m;
+  const vis=D.PRODUCTS.filter(x=>x.cat===p.cat), i=vis.indexOf(p);
+  const t=mv==="up"?i-1:mv==="down"?i+1:mv==="top"?0:vis.length-1;
+  if(t<0||t>=vis.length||t===i) return;
+  const tp=vis[t]; D.PRODUCTS.splice(D.PRODUCTS.indexOf(p),1);
+  const k=D.PRODUCTS.indexOf(tp); D.PRODUCTS.splice(mv==="up"||mv==="top"?k:k+1,0,p);
+  setDirty(true); drawProd();
+  const r=document.querySelector('.it[data-id="'+id+'"]'); if(r) r.scrollIntoView({block:"center"});
+});
+ 
 /* ---------- ajustes ---------- */
 function drawAj(){
   const P=D.PRECIO_CAT;
