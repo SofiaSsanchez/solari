@@ -94,7 +94,7 @@ const PRODUCTS = [
 {"id":"pie01","cat":"piedras","n":"Collar de perlas con cruz","p":8000,"s":1,"v":1796408958596,"fotos":["pie01_mx9biknnir.jpg"]},
 {"id":"pie02","cat":"piedras","n":"Collar de perlas con Saturno","p":8000,"s":1,"v":1796408928301,"fotos":["pie02_mx9bhx0kpm.jpg"]},
 {"id":"pie03","cat":"piedras","n":"Rosario negro con pentagrama y púa","p":14000,"s":1,"v":1796408939600,"fotos":["pie03_mx9bi70jml.jpg"]},
-{"id":"pie04","cat":"piedras","n":"Rosario rojo con cruces","p":5000,"s":0,"off":true},
+{"id":"pie04","cat":"piedras","n":"Rosario rojo con cruces","p":5000,"s":1,"v":1796427988091,"fotos":["pie04_mx9mufmd3f.jpg"]},
 {"id":"aro16","cat":"aros","n":"Aros manos esqueleto","p":null,"s":1,"v":1796412084818},
 {"id":"aro02","cat":"aros","n":"Aros fantasmitas enojados","p":null,"s":1,"v":1796411609447},
 {"id":"aro03","cat":"aros","n":"Aros calabazas","p":null,"s":0,"off":true},
@@ -224,7 +224,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
