@@ -454,19 +454,20 @@ $("#fwa").href="https://wa.me/"+WHATSAPP;
   const e=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const y=new Date().getFullYear(), anio=(LEGAL.desde&&LEGAL.desde<y)?LEGAL.desde+"–"+y:y;
   const wa=t=>"https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(t);
-  const arrep=wa("Hola, quiero ejercer mi derecho de arrepentimiento (botón de arrepentimiento).\nNombre y apellido: \nDNI: \nN° de pedido / fecha de compra: \nProducto/s: ");
+ const arrep=wa("¡Hola! Quisiera hacer una devolución de mi compra (botón de arrepentimiento). Te paso mis datos:\nNombre y apellido: \nN° de pedido / fecha de compra: \nProducto/s: \n¡Gracias!");
   const sena=(typeof SENA!=="undefined"&&SENA>0)?"Para reservar el pedido se abona una seña del "+SENA+"%. ":"";
   const envio=(typeof ENVIO_CLIENTE!=="undefined"&&ENVIO_CLIENTE)?e(ENVIO_CLIENTE)+" ":"";
   box.innerHTML=
    '<a class="lb" href="'+e(arrep)+'" target="_blank" rel="noopener">Botón de arrepentimiento</a>'+
    '<p>© '+anio+' '+e(LEGAL.titular)+'. Todos los derechos reservados.</p>'+
-   '<p>Titular: '+e(LEGAL.titular)+' · CUIT '+e(LEGAL.cuit)+'<br>Domicilio: '+e(LEGAL.domicilio)+
+   '<p>Titular: '+e(LEGAL.titular)+' · '<br>Domicilio: '+e(LEGAL.domicilio)+
      '<br>Atención: <a href="https://wa.me/'+e(WHATSAPP)+'" target="_blank" rel="noopener">WhatsApp</a>'+
      (LEGAL.email?' · <a href="mailto:'+e(LEGAL.email)+'">'+e(LEGAL.email)+'</a>':'')+'</p>'+
    '<details><summary>Términos y condiciones</summary>'+
      '<p><b>Precios y stock.</b> Los precios están en pesos argentinos y los productos son piezas con stock limitado; la compra se confirma por WhatsApp. '+sena+'</p>'+
      '<p><b>Envíos y entregas.</b> '+envio+'</p>'+
-     '<p><b>Derecho de arrepentimiento.</b> Podés revocar tu compra dentro de los 10 días corridos desde que recibís el producto, sin costo y sin necesidad de registrarte, usando el botón de arrepentimiento de esta página. El producto debe devolverse sin uso y en las mismas condiciones en que lo recibiste.</p>'+
+          '<p><b>Cambios por falla o daño.</b> Si tu pieza llega con una falla o daño que ya tenía antes de que la recibieras, escribime por WhatsApp lo antes posible con fotos y la cambiamos o te devolvemos el dinero, sin costo para vos.</p>'+
+     '<p><b>Arrepentimiento.</b> Además, podés arrepentirte de tu compra dentro de los 10 días corridos de recibida, desde el botón de arrepentimiento de esta página, sin necesidad de registrarte. El producto debe volver sin uso y en las mismas condiciones en que lo recibiste.</p>'+
      '<p><b>Propiedad intelectual.</b> Las fotos, textos, diseños y la marca Solari pertenecen a su titular. No pueden copiarse ni reutilizarse sin autorización por escrito.</p>'+
      '<p><b>Datos personales.</b> Los datos que me pasás (nombre, dirección, teléfono) se usan solo para gestionar tu pedido y no se comparten con terceros, salvo el correo o punto de entrega. Podés pedir que los modifique o elimine escribiéndome. El titular de los datos puede ejercer el derecho de acceso (Ley 25.326); la AAIP es el órgano de control.</p>'+
    '</details>'+
