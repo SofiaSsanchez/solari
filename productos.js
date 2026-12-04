@@ -84,7 +84,7 @@ const PRODUCTS = [
 {"id":"col15","cat":"collares","n":"Collar corazón rojo con alitas","p":17000,"s":1,"v":1796403515558,"fotos":["col15_mx989vzgps.jpg"]},
 {"id":"col16","cat":"collares","n":"Collar corazón con alitas y gotas","p":17000,"s":1,"v":1796403625362,"fotos":["col16_mx98cacs28.jpg"]},
 {"id":"col17","cat":"collares","n":"Collar polilla","p":17000,"s":2},
-{"id":"col18","cat":"collares","n":"Collar camafeo negro de polilla","p":22000,"s":1,"v":1796403782011},
+{"id":"col18","cat":"collares","n":"Collar camafeo negro de polilla","p":22000,"s":1,"v":1796407866368,"fotos":["col18_mx9avi8jrx.jpg","col18_mx9avk5c5p.jpg"]},
 {"id":"col19","cat":"collares","n":"Collar cruz con piedra roja","p":17000,"s":2,"v":1796403808908,"fotos":["col19_mx98g69wts.jpg"]},
 {"id":"col20","cat":"collares","n":"Collar murciélago rojo con cadenas","p":17000,"s":2,"v":1796403853472,"fotos":["col20_mx98h4b43e.jpg"]},
 {"id":"pie01","cat":"piedras","n":"Collar de perlas con cruz","p":8000,"s":1},
@@ -207,7 +207,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
