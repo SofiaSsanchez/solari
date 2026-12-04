@@ -39,7 +39,7 @@ const PUNTOS = [
    {"id":"cho01","cat":"chockers","n":"Choker cruz gótica roja","p":null,"s":1,"fotos":["cho01_2.jpg","cho01_3.jpg"],"desc":"Escribí acá la descripción.","med":"Medidas"},
 */
 const PRODUCTS = [
-{"id":"hil01","cat":"hilo","n":"collar hilo catedral gótica","p":10000,"s":1,"v":1794103132409},
+{"id":"hil01","cat":"hilo","n":"collar hilo catedral gótica","p":null,"s":1,"v":1794103132409},
 {"id":"cho01","cat":"chockers","n":"Choker cruz gótica roja","p":8000,"s":1,"v":1796402373683},
 {"id":"cho02","cat":"chockers","n":"Choker luna creciente","p":8000,"s":1},
 {"id":"cho03","cat":"chockers","n":"Choker corazón de púas","p":8000,"s":1},
@@ -148,10 +148,10 @@ const PRODUCTS = [
 {"id":"ani23","cat":"anillos","n":"Anillo rosé de corazones","p":null,"s":1,"desc":"Talle 19"},
 {"id":"ani24","cat":"anillos","n":"Anillo dorado ondas","p":null,"s":1,"desc":"Talle 16"},
 {"id":"col21","cat":"collares","n":"collar cruz roja con púas","p":22000,"s":1,"v":1796407732731,"desc":"Púas de acero quirúrgico","fotos":["col21_mx9asq1dsi.jpg","col21_mx9astsgl1.jpg","col21_mx9b6mghyz.jpg"]},
-{"id":"hil02","cat":"hilo","n":"collar hilo cruz negra","p":10000,"s":1,"v":1794103638909},
-{"id":"hil03","cat":"hilo","n":"collar hilo negro destello","p":10000,"s":1,"v":1794103697013},
-{"id":"hil04","cat":"hilo","n":"collar hilo corazón negro ","p":10000,"s":1,"v":1794103922322},
-{"id":"hil05","cat":"hilo","n":"collar hilo corazón negro con rayos","p":10000,"s":1,"v":1794104021458},
+{"id":"hil02","cat":"hilo","n":"collar hilo cruz negra","p":null,"s":1,"v":1794103638909},
+{"id":"hil03","cat":"hilo","n":"collar hilo negro destello","p":null,"s":1,"v":1794103697013},
+{"id":"hil04","cat":"hilo","n":"collar hilo corazón negro ","p":null,"s":1,"v":1794103922322},
+{"id":"hil05","cat":"hilo","n":"collar hilo corazón negro con rayos","p":null,"s":1,"v":1794104021458},
 {"id":"cho08","cat":"collares","n":"Collar corazón negro con cadenas","p":null,"s":1,"v":1796403964491,"fotos":["cho08_mx98l1oogc.jpg"]},
 {"id":"col22","cat":"collares","n":"Collar conector tribal","p":22000,"s":4,"v":1796407813015,"desc":"Dije de acero quirúrgico","fotos":["col22_mx98r73hz9.jpg","col22_mx9au4vdvq.jpg"]},
 {"id":"col23","cat":"collares","n":"Corazón de sangre","p":null,"s":1,"v":1796404466396,"fotos":["col23_mx98ub52wm.jpg"]},
@@ -215,7 +215,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
