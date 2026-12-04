@@ -212,6 +212,11 @@ footer .legal p{margin:0 0 8px;font:inherit;letter-spacing:.02em;color:inherit}
 footer .legal details{margin:12px 0;text-align:left;border:1px solid var(--line);background:rgba(11,11,11,.85);padding:10px 14px}
 footer .legal summary{cursor:pointer;text-align:center;color:var(--gold2);letter-spacing:.1em;text-transform:uppercase;font-size:11px}
 footer .legal details p{margin:10px 0 0;color:var(--tx)}
+ /* categorías del inicio: más chicas y centradas */
+.tiles{--n:3;--g:8px;display:flex;flex-wrap:wrap;justify-content:center;gap:var(--g);max-width:960px;margin:26px auto 0}
+.tiles .tile{flex:0 0 calc((100% - (var(--n) - 1)*var(--g))/var(--n))}
+.tiles .tile span{font-size:9.5px;letter-spacing:.08em;padding:16px 3px 7px;line-height:1.35}
+@media(min-width:900px){.tiles{--n:3;max-width:480px}}
 </style></head><body>
 <div id="bgfx"><div class="fog f1"></div><div class="fog f2"></div><div class="fog f3"></div><canvas id="dust"></canvas><img class="bgo o1" data-d="vid" alt=""><img class="bgo o2" data-d="cruz" alt=""><img class="bgo o3" data-d="fil" alt=""></div>
 <header><img class="hsun" data-d="sol" alt="Solari" onclick="go('inicio')"><h1 onclick="go('inicio')" style="cursor:pointer">SOLARI</h1><p>Gothic Jewelry</p><img class="flor" data-d="flor" alt=""></header>
