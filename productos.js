@@ -125,8 +125,8 @@ const PRODUCTS = [
 {"id":"pul05","cat":"pulseras","n":"Pulsera de malla","p":null,"s":1,"v":1796416304693},
 {"id":"pul03","cat":"pulseras","n":"Pulsera de bolitas con corazones de colores","p":5000,"s":1,"v":1796412140719},
 {"id":"pul04","cat":"pulseras","n":"Pulsera dorada con esqueleto","p":5000,"s":1,"v":1796412143786},
-{"id":"pul01","cat":"pulseras","n":"Pulsera de hojitas de afeitar","p":5000,"s":2,"v":1796416367631,"fotos":["pul01_mw5iq9a6z6.jpg"]},
-{"id":"lla01","cat":"llaveros","n":"Llavero flor","p":10000,"s":2,"v":1796402334026},
+{"id":"pul01","cat":"pulseras","n":"Pulsera de hojitas de afeitar","p":5000,"s":1,"v":1796416367631,"fotos":["pul01_mw5iq9a6z6.jpg"]},
+{"id":"lla01","cat":"llaveros","n":"Llavero flor","p":10000,"s":1,"v":1796402334026},
 {"id":"lla02","cat":"llaveros","n":"Llavero estrella con púas","p":10000,"s":0,"v":1796402327083},
 {"id":"ani02","cat":"anillos","n":"Anillo nudo de bruja","p":null,"s":2,"desc":"Talle 21","v":1796410820070},
 {"id":"ani27","cat":"anillos","n":"Anillo cadena","p":null,"s":1,"v":1796411206514,"desc":"Talle 16"},
@@ -141,20 +141,20 @@ const PRODUCTS = [
 {"id":"ani08","cat":"anillos","n":"Anillo de triángulos","p":null,"s":2,"desc":"Talle 17"},
 {"id":"ani09","cat":"anillos","n":"Anillo de rectángulos","p":null,"s":1,"desc":"Talle 17"},
 {"id":"ani10","cat":"anillos","n":"Anillo clavo negro","p":null,"s":1,"desc":"Talle 17"},
-{"id":"ani11","cat":"anillos","n":"Anillo hueso","p":5000,"s":1,"desc":"Talle 17"},
 {"id":"ani12","cat":"anillos","n":"Anillo clavo celeste","p":null,"s":1,"desc":"Talle 18"},
 {"id":"ani13","cat":"anillos","n":"Anillo estrella","p":null,"s":0,"off":true},
 {"id":"ani14","cat":"anillos","n":"Anillo hexágono","p":null,"s":1,"desc":"Talle 15"},
-{"id":"ani15","cat":"anillos","n":"Anillo corazón trenzado","p":5000,"s":1,"desc":"Talle 17"},
 {"id":"ani16","cat":"anillos","n":"Anillo dorado clavo violeta","p":null,"s":1,"desc":"Talle 19"},
 {"id":"ani17","cat":"anillos","n":"Anillo dorado clavo celeste","p":null,"s":1,"desc":"Talle 18"},
 {"id":"ani18","cat":"anillos","n":"Anillo dorado clavo rojo","p":null,"s":1,"desc":"Talle 18"},
-{"id":"ani19","cat":"anillos","n":"Anillo dorado negro con strass","p":5000,"s":1,"desc":"Regulable"},
 {"id":"ani20","cat":"anillos","n":"Anillo dorado de monedas","p":null,"s":1,"desc":"Talle 16"},
 {"id":"ani21","cat":"anillos","n":"Anillo dorado nudo de bruja","p":null,"s":1,"desc":"Talles 17, 18 y 19"},
 {"id":"ani24","cat":"anillos","n":"Anillo dorado ondas","p":null,"s":1,"desc":"Talle 16"},
 {"id":"ani22","cat":"anillos","n":"Anillo rosé trenzado","p":null,"s":1,"desc":"Talle 18"},
 {"id":"ani23","cat":"anillos","n":"Anillo rosé de corazones","p":null,"s":1,"desc":"Talle 19"},
+{"id":"ani11","cat":"anillos","n":"Anillo hueso","p":5000,"s":1,"desc":"Talle 17"},
+{"id":"ani15","cat":"anillos","n":"Anillo corazón trenzado","p":5000,"s":1,"desc":"Talle 17"},
+{"id":"ani19","cat":"anillos","n":"Anillo dorado negro con strass","p":5000,"s":1,"desc":"Regulable"},
 {"id":"hil02","cat":"hilo","n":"collar hilo cruz negra","p":null,"s":1,"v":1794103638909},
 {"id":"hil03","cat":"hilo","n":"collar hilo negro destello","p":null,"s":1,"v":1794103697013},
 {"id":"hil04","cat":"hilo","n":"collar hilo corazón negro ","p":null,"s":1,"v":1794103922322},
@@ -224,7 +224,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
