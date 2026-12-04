@@ -389,7 +389,7 @@ function send(){
   if(!canSend()) return;
   const bad=Object.keys(cart).find(id=>cart[id]>byId(id).s);
   if(bad){ alert("Se agotó stock de: "+byId(bad).n); return; }
-  const a=document.createElement("a"); a.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg())}`; a.target="_blank"; a.rel="noopener"; a.click();
+  const a=document.createElement("a"); a.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg())}`; a.target="_blank"; a.rel="noopener"; a.click(); nroPedido=null;
 }
 /* ---- ficha de producto ---- */
 let pid=null, gi=0;
