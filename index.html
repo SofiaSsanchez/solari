@@ -407,7 +407,6 @@ function renderP(){
   const p=byId(pid); if(!p) return;
   const fs=fotosDe(p), q=cart[p.id]||0, out=p.s<=0, c=CATS.find(x=>x.k===p.cat)||{}, pr=PR(p), many=fs.length>1;
   const det=[["Categoría",c.t||""]];
-  if(c.d) det.push(["Detalle",c.d[0].toUpperCase()+c.d.slice(1)]);
   if(p.med) det.push(["Medidas",p.med]);
   det.push(["Disponibilidad",out?"Agotado":p.s===1?"Última unidad":p.s+" unidades"]);
   const act = out ? `<button class="btn" disabled>Agotado</button>`
