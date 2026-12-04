@@ -206,7 +206,7 @@ const CATS = [
  {
   "k": "aros",
   "t": "Aros",
-  "d": ""
+  "d": "con gancho de acero quirúrgico"
  },
  {
   "k": "pulseras",
