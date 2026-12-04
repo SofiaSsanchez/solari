@@ -13,6 +13,14 @@ const ENTREGAS = [
 const DESC_EFECTIVO = 10;   // % de descuento pagando en efectivo (poné 0 para sacarlo)
 const SENA = 25;             // % de seña obligatoria para reservar el pedido (poné 0 para sacarla)
 const ENVIO_CLIENTE = "Una vez finalizada la compra, se coordina por Whatsapp dependiendo del costo dado por Correo Argentino.";   // aviso sobre el envío (dejalo "" para sacarlo)
+
+/* Datos legales del pie de página */
+const LEGAL = {
+  titular:   "Sofia Sanchez",
+  domicilio: "La Plata, Buenos Aires, Argentina",
+  email:     "solarijoyeria@gmail.com",
+  desde:     2025
+};
  
 /* Precio por categoría: se usa para todos los productos de esa categoría que NO tengan su propio "p".
    Ej: aros: 6500. Dejá null si todavía no tenés precio. */
