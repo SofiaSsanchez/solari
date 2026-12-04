@@ -65,8 +65,8 @@ const PRODUCTS = [
 {"id":"cad08","cat":"cadenitas","n":"Cadenita corazón rojo con rayos","p":11000,"s":4,"v":1796402653078,"med":"Cadena de 50 cm","desc":"Cadena de acero quirúrgico"},
 {"id":"cad09","cat":"cadenitas","n":"Cadenita corazón rojo con púas","p":11000,"s":3,"v":1796402660881,"med":"Cadena de 50 cm","desc":"Cadena de acero quirúrgico"},
 {"id":"cad10","cat":"cadenitas","n":"Cadenita corazón bordó con alitas","p":11000,"s":2,"v":1796402712449,"med":"Cadena de 50 cm","desc":"Cadena de acero quirúrgico"},
-{"id":"cad11","cat":"cadenitas","n":"Cadenita corazón blanco con alitas negras","p":11000,"s":1,"desc":"Cadena de aleación esmaltada","v":1796402731567},
-{"id":"cad12","cat":"cadenitas","n":"Cadenita corazón negro con alitas negras","p":11000,"s":1,"desc":"Cadena de aleación esmaltada.","v":1796402751667},
+{"id":"cad11","cat":"cadenitas","n":"Cadenita corazón blanco con alitas negras","p":5000,"s":1,"desc":"Cadena de aleación esmaltada","v":1796402731567,"med":"Cadena de 43 cm"},
+{"id":"cad12","cat":"cadenitas","n":"Cadenita corazón negro con alitas negras","p":5000,"s":1,"desc":"Cadena de aleación esmaltada.","v":1796402751667,"med":"Cadena de 43 cm"},
 {"id":"cad13","cat":"cadenitas","n":"Cadenita murciélago rojo","p":11000,"s":1,"v":1796421486115,"med":"Cadena de 43 cm","desc":"Cadena de acero quirúrgico"},
 {"id":"cad14","cat":"cadenitas","n":"Cadenita murciélago negro","p":11000,"s":1,"v":1796421490271,"med":"Cadena de 45 cm","desc":"Cadena de acero quirúrgico"},
 {"id":"cad15","cat":"cadenitas","n":"Cadenita polilla","p":11000,"s":2,"v":1796415907985,"desc":"Cadena de acero quirúrgico"},
@@ -224,7 +224,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
