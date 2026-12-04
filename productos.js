@@ -155,7 +155,7 @@ const PRODUCTS = [
 {"id":"cho08","cat":"collares","n":"Collar corazón negro con cadenas","p":17000,"s":1,"v":1796403964491,"fotos":["cho08_mx98l1oogc.jpg"]},
 {"id":"col22","cat":"collares","n":"Collar conector tribal","p":22000,"s":3,"v":1796404293066,"desc":"Dije de acero quirúrgico","fotos":["col22_mx98r73hz9.jpg"]},
 {"id":"col23","cat":"collares","n":"Corazón de sangre","p":17000,"s":1,"v":1796404466396,"fotos":["col23_mx98ub52wm.jpg"]},
-{"id":"col24","cat":"collares","n":"Collar corazón negro con perlas","p":17000,"s":3,"v":1796404700739,"fotos":["col24_mx98zglhcv.jpg"]}
+{"id":"col24","cat":"collares","n":"Collar corazón negro con perlas","p":17000,"s":3,"v":1796404700739,"fotos":["col24_mx98zglhcv.jpg","col24_mx993mb70u.jpg"]}
 ];
 /* ============================================= */
 const CATS = [
@@ -207,7 +207,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
