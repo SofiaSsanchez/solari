@@ -375,11 +375,13 @@ function modal(){
   sh.innerHTML=h;
 }
 const esc = s => s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+ let nroPedido=null;
+function nuevoNro(){const d=new Date(),p=n=>String(n).padStart(2,"0"),A="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",b=crypto.getRandomValues(new Uint8Array(4));return "SOL-"+String(d.getFullYear()).slice(2)+p(d.getMonth()+1)+p(d.getDate())+"-"+[...b].map(x=>A[x%32]).join("");}
 function msg(){
   const its=Object.keys(cart).map(id=>{const p=byId(id);return p.n+(cart[id]>1?` (x${cart[id]})`:"")});
   const lista = its.length>1 ? its.slice(0,-1).join(", ")+" y "+its.slice(-1) : its[0];
   const e=ENTREGAS[ent];
-  return `Hola, mi nombre es ${nombreCliente.trim()||"..."}, quiero comprar ${lista}.`+totalMsg()+` ${PAGOS[pago].msg[0].toUpperCase()+PAGOS[pago].msg.slice(1)}.`+senaMsg()+` ${e.msg}.`+(e.pide&&ENVIO_NOTA?" Entiendo que el envío no está incluido en el precio.":"")+(e.pide&&direccion.trim()?` ${e.pide}: ${direccion.trim()}.`:"");
+  return `Hola, mi nombre es ${nombreCliente.trim()||"..."} (pedido N° ${nroPedido||(nroPedido=nuevoNro())}), quiero comprar ${lista}.`+totalMsg()+` ${PAGOS[pago].msg[0].toUpperCase()+PAGOS[pago].msg.slice(1)}.`+senaMsg()+` ${e.msg}.`+(e.pide&&ENVIO_NOTA?" Entiendo que el envío no está incluido en el precio.":"")+(e.pide&&direccion.trim()?` ${e.pide}: ${direccion.trim()}.`:"");
 }
 const canSend=()=>{ const e=ENTREGAS[ent]; return ent!=null && !!nombreCliente.trim() && !(e&&e.pide&&!direccion.trim()); };
 function refreshMsg(){ const m=$(".msg"); if(m) m.textContent=msg(); const b=$("#sendb"); if(b) b.disabled=!canSend(); }
@@ -454,11 +456,11 @@ $("#fwa").href="https://wa.me/"+WHATSAPP;
   const e=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const y=new Date().getFullYear(), anio=(LEGAL.desde&&LEGAL.desde<y)?LEGAL.desde+"–"+y:y;
   const wa=t=>"https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(t);
- const arrep=wa("¡Hola! Quisiera hacer una devolución de mi compra (botón de arrepentimiento). Te paso mis datos:\nNombre y apellido: \nN° de pedido / fecha de compra: \nProducto/s: \n¡Gracias!");
+  const arrep=wa("¡Hola! Quisiera hacer una devolución de mi compra por una falla o daño. Te paso mis datos:\nNombre y apellido: \nN° de pedido / fecha de compra: \nProducto/s: \n¡Gracias!");
   const sena=(typeof SENA!=="undefined"&&SENA>0)?"Para reservar el pedido se abona una seña del "+SENA+"%. ":"";
   const envio=(typeof ENVIO_CLIENTE!=="undefined"&&ENVIO_CLIENTE)?e(ENVIO_CLIENTE)+" ":"";
   box.innerHTML=
-   '<a class="lb" href="'+e(arrep)+'" target="_blank" rel="noopener">Botón de arrepentimiento</a>'+
+   '<a class="lb" href="'+e(arrep)+'" target="_blank" rel="noopener">Reportar falla o error en el producto recibido</a>'+
    '<p>© '+anio+' '+e(LEGAL.titular)+'. Todos los derechos reservados.</p>'+
    '<p>Titular: '+e(LEGAL.titular)+' · <br>Domicilio: '+e(LEGAL.domicilio)+
      '<br>Atención: <a href="https://wa.me/'+e(WHATSAPP)+'" target="_blank" rel="noopener">WhatsApp</a>'+
@@ -466,12 +468,10 @@ $("#fwa").href="https://wa.me/"+WHATSAPP;
    '<details><summary>Términos y condiciones</summary>'+
      '<p><b>Precios y stock.</b> Los precios están en pesos argentinos y los productos son piezas con stock limitado; la compra se confirma por WhatsApp. '+sena+'</p>'+
      '<p><b>Envíos y entregas.</b> '+envio+'</p>'+
-          '<p><b>Cambios por falla o daño.</b> Si tu pieza llega con una falla o daño que ya tenía antes de que la recibieras, escribime por WhatsApp lo antes posible con fotos y la cambiamos o te devolvemos el dinero, sin costo para vos.</p>'+
-     '<p><b>Arrepentimiento.</b> Además, podés arrepentirte de tu compra dentro de los 10 días corridos de recibida, desde el botón de arrepentimiento de esta página, sin necesidad de registrarte. El producto debe volver sin uso y en las mismas condiciones en que lo recibiste.</p>'+
+     '<p><b>Cambios por falla o daño.</b> Si tu pieza llega con una falla o daño que ya tenía antes de que la recibieras, escribime por WhatsApp lo antes posible con fotos y la cambiamos o te devolvemos el dinero, sin costo para vos.</p>'+
      '<p><b>Propiedad intelectual.</b> Las fotos, textos, diseños y la marca Solari pertenecen a su titular. No pueden copiarse ni reutilizarse sin autorización por escrito.</p>'+
      '<p><b>Datos personales.</b> Los datos que me pasás (nombre, dirección, teléfono) se usan solo para gestionar tu pedido y no se comparten con terceros, salvo el correo o punto de entrega. Podés pedir que los modifique o elimine escribiéndome. El titular de los datos puede ejercer el derecho de acceso (Ley 25.326); la AAIP es el órgano de control.</p>'+
-   '</details>'+
-   '<p><a href="https://www.argentina.gob.ar/produccion/defensadelconsumidor" target="_blank" rel="noopener">Defensa de las y los Consumidores. Para reclamos ingresá acá.</a></p>';
+   '</details>';
 })();
 /* ---- cursor personalizado (solo con mouse) ---- */
 (function(){
