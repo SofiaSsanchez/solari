@@ -2,6 +2,29 @@
    Se activa cuando en productos.js dice:  const TIENDA_ABIERTA = false;
    Si dice true (o no existe), este archivo no hace nada. */
 (function(){
+  const estaba = !(typeof TIENDA_ABIERTA !== "undefined" && TIENDA_ABIERTA === false);
+  let busy = false;
+  async function chequear(){
+    if (busy || document.hidden) return;
+    busy = true;
+    try {
+      const r = await fetch("productos.js?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) return;
+      const m = (await r.text()).match(/const\s+TIENDA_ABIERTA\s*=\s*(true|false)/);
+      if (m && (m[1] === "true") !== estaba) {
+        try { if (Date.now() - (+sessionStorage.getItem("solari_rl") || 0) < 120000) return; sessionStorage.setItem("solari_rl", Date.now()); } catch(e){}
+        try { await fetch("productos.js", { cache: "reload" }); } catch(e){}
+        location.reload();
+      }
+    } catch(e){} finally { busy = false; }
+  }
+  setInterval(chequear, 60000);
+  document.addEventListener("visibilitychange", chequear);
+  addEventListener("focus", chequear);
+  addEventListener("pageshow", e => { if (e.persisted) chequear(); });
+})();
+
+(function(){
   if (typeof TIENDA_ABIERTA === "undefined" || TIENDA_ABIERTA !== false) return;
 
   const titulo = typeof CIERRE_TITULO !== "undefined" ? CIERRE_TITULO : "Tienda cerrada por el momento";
