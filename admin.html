@@ -293,7 +293,7 @@ function build(t){
   sub(/const PUNTOS = \[[\s\S]*?\n\];/,"const PUNTOS = [\n"+D.PUNTOS.filter(x=>x.n||x.d).map(x=>"  "+JSON.stringify(x)).join(",\n")+"\n];","puntos de entrega");
   const put=(name,re,ln)=>{if(re.test(t))t=t.replace(re,()=>ln);else if(new RegExp("const "+name+"\\b").test(t))miss.push(name);else t=t.replace(/\s*$/,"\n")+ln+"\n";};
   const S='(?:"(?:[^"\\\\]|\\\\.)*"|\'(?:[^\'\\\\]|\\\\.)*\'|`[^`]*`)';
-  put("TIENDA_ABIERTA",/const TIENDA_ABIERTA\s*=\s*[^;\n]*;/,"const TIENDA_ABIERTA = "+(D.TIENDA?"true":"false")+";   // true = abierta · false = cerrada");
+  put("TIENDA_ABIERTA",/const TIENDA_ABIERTA\s*=\s*[^;\n]*;[^\n]*/,"const TIENDA_ABIERTA = "+(D.TIENDA?"true":"false")+";   // true = abierta · false = cerrada");
   put("CIERRE_TITULO",new RegExp("const CIERRE_TITULO\\s*=\\s*"+S+"\\s*;"),"const CIERRE_TITULO = "+JSON.stringify(D.CT)+";");
   put("CIERRE_TEXTO",new RegExp("const CIERRE_TEXTO\\s*=\\s*"+S+"\\s*;"),"const CIERRE_TEXTO = "+JSON.stringify(D.CX)+";");
   put("CIERRE_REABRE",new RegExp("const CIERRE_REABRE\\s*=\\s*"+S+"\\s*;"),"const CIERRE_REABRE = "+JSON.stringify(D.CR)+";");
