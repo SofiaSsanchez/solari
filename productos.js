@@ -56,7 +56,7 @@ const PRODUCTS = [
 {"id":"cad07","cat":"cadenitas","n":"Cadenita corazón negro con rayos","p":11000,"s":5,"v":1796402644346,"fotos":["cad07_mx97r6pz7e.jpg"]},
 {"id":"cad08","cat":"cadenitas","n":"Cadenita corazón rojo con rayos","p":11000,"s":4,"v":1796402653078,"fotos":["cad08_mx97rdr09t.jpg"]},
 {"id":"cad09","cat":"cadenitas","n":"Cadenita corazón rojo con púas","p":11000,"s":3,"v":1796402660881,"fotos":["cad09_mx97rkf63p.jpg"]},
-{"id":"cad10","cat":"cadenitas","n":"Cadenita corazón rojo con alitas","p":11000,"s":2,"v":1796402712449,"fotos":["cad10_mx97ss4lmf.jpg"]},
+{"id":"cad10","cat":"cadenitas","n":"Cadenita corazón bordó con alitas","p":11000,"s":2,"v":1796402712449,"fotos":["cad10_mx97ss4lmf.jpg"]},
 {"id":"cad11","cat":"cadenitas","n":"Cadenita corazón blanco con alitas negras","p":11000,"s":1,"desc":"Cadena de aleación esmaltada.","v":1796402731567,"fotos":["cad11_mx97t754e1.jpg"]},
 {"id":"cad12","cat":"cadenitas","n":"Cadenita corazón negro con alitas negras","p":11000,"s":1,"desc":"Cadena de aleación esmaltada.","v":1796402751667,"fotos":["cad12_mx97tm7vu9.jpg"]},
 {"id":"cad13","cat":"cadenitas","n":"Cadenita murciélago rojo","p":11000,"s":1,"fotos":["cad13_mx97vyhmmv.jpg"]},
@@ -81,7 +81,7 @@ const PRODUCTS = [
 {"id":"col12","cat":"collares","n":"Collar con púas y cadenas","p":20000,"s":1,"v":1796403426428,"fotos":["col12_mx987zaamw.jpg"]},
 {"id":"col13","cat":"collares","n":"Collarcorazón rojo oscuro con alitas","p":17000,"s":2,"v":1796403442585,"fotos":["col13_mx988gyl3y.jpg"]},
 {"id":"col14","cat":"collares","n":"Collar cruz roja con perlas negras","p":17000,"s":1},
-{"id":"col15","cat":"collares","n":"Collar corazón rojo con alitas","p":17000,"s":1},
+{"id":"col15","cat":"collares","n":"Collar corazón rojo con alitas","p":17000,"s":1,"v":1796403515558,"fotos":["col15_mx989vzgps.jpg"]},
 {"id":"col16","cat":"collares","n":"Collar corazón con alitas y gotas","p":17000,"s":1},
 {"id":"col17","cat":"collares","n":"Collar polilla","p":17000,"s":2},
 {"id":"col18","cat":"collares","n":"Collar camafeo negro de polilla","p":22000,"s":1},
@@ -203,7 +203,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
