@@ -204,6 +204,14 @@ html.hc-down #cs b{transform:scale(.8)}
 .mas{display:block;margin-top:14px;text-align:center;color:var(--gold2);font-size:11.5px;letter-spacing:.1em;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:3px}
 @media(min-width:720px){.pd{display:grid;grid-template-columns:1fr 1fr}.pi{padding:26px 22px}}
 .envnote{font-size:12px;letter-spacing:.06em;color:var(--gold2);margin:-6px auto 18px;max-width:460px}
+footer .legal{max-width:560px;margin:34px auto 0;padding-top:22px;border-top:1px solid var(--line);font-size:11.5px;line-height:1.7;color:var(--mut)}
+footer .legal a{display:inline;margin:0;font-size:inherit;letter-spacing:.04em;text-transform:none}
+footer .legal .lb{display:inline-block;margin:0 0 14px;padding:10px 20px;border:1px solid var(--gold);color:var(--gold2);font-size:12px;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid var(--gold)}
+footer .legal .lb:hover{background:rgba(166,138,91,.12)}
+footer .legal p{margin:0 0 8px;font:inherit;letter-spacing:.02em;color:inherit}
+footer .legal details{margin:12px 0;text-align:left;border:1px solid var(--line);background:rgba(11,11,11,.85);padding:10px 14px}
+footer .legal summary{cursor:pointer;text-align:center;color:var(--gold2);letter-spacing:.1em;text-transform:uppercase;font-size:11px}
+footer .legal details p{margin:10px 0 0;color:var(--tx)}
 </style></head><body>
 <div id="bgfx"><div class="fog f1"></div><div class="fog f2"></div><div class="fog f3"></div><canvas id="dust"></canvas><img class="bgo o1" data-d="vid" alt=""><img class="bgo o2" data-d="cruz" alt=""><img class="bgo o3" data-d="fil" alt=""></div>
 <header><img class="hsun" data-d="sol" alt="Solari" onclick="go('inicio')"><h1 onclick="go('inicio')" style="cursor:pointer">SOLARI</h1><p>Gothic Jewelry</p><img class="flor" data-d="flor" alt=""></header>
@@ -211,7 +219,8 @@ html.hc-down #cs b{transform:scale(.8)}
 <main id="main"></main>
 <footer><img class="flor" data-d="flor" alt=""><img class="fsun" data-d="sol" alt=""><p>SOLARI</p><span>Gothic Jewelry · La Plata</span>
 <div class="fig"><h4>¿Querés conocer más?</h4><div class="fp">Seguime en Instagram y mirá más de Solari</div><a class="btn cta igb" href="https://www.instagram.com/solari.sl/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>@solari.sl</a></div>
-<a id="fwa" target="_blank" rel="noopener">Escribime por WhatsApp</a></footer>
+<a id="fwa" target="_blank" rel="noopener">Escribime por WhatsApp</a>
+<div class="legal" id="legal"></div></footer>
 <button class="fab" id="fab">Mi carrito · <span id="cnt">0</span></button>
 <div class="ov" id="ov"><div class="sh" id="sh"></div></div>
 <div class="ov" id="pv"><div class="sh pd" id="pd"></div></div>
@@ -439,6 +448,30 @@ function fx(){
 document.querySelectorAll("[data-d]").forEach(e=>e.src=D[e.dataset.d]||"");
 {const l=document.createElement("link");l.rel="icon";l.href=D.fav||"";document.head.appendChild(l);}
 $("#fwa").href="https://wa.me/"+WHATSAPP;
+ /* ---- pie legal (datos en LEGAL, dentro de productos.js) ---- */
+(function(){
+  const box=$("#legal"); if(!box||typeof LEGAL==="undefined") return;
+  const e=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const y=new Date().getFullYear(), anio=(LEGAL.desde&&LEGAL.desde<y)?LEGAL.desde+"–"+y:y;
+  const wa=t=>"https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(t);
+  const arrep=wa("Hola, quiero ejercer mi derecho de arrepentimiento (botón de arrepentimiento).\nNombre y apellido: \nDNI: \nN° de pedido / fecha de compra: \nProducto/s: ");
+  const sena=(typeof SENA!=="undefined"&&SENA>0)?"Para reservar el pedido se abona una seña del "+SENA+"%. ":"";
+  const envio=(typeof ENVIO_CLIENTE!=="undefined"&&ENVIO_CLIENTE)?e(ENVIO_CLIENTE)+" ":"";
+  box.innerHTML=
+   '<a class="lb" href="'+e(arrep)+'" target="_blank" rel="noopener">Botón de arrepentimiento</a>'+
+   '<p>© '+anio+' '+e(LEGAL.titular)+'. Todos los derechos reservados.</p>'+
+   '<p>Titular: '+e(LEGAL.titular)+' · CUIT '+e(LEGAL.cuit)+'<br>Domicilio: '+e(LEGAL.domicilio)+
+     '<br>Atención: <a href="https://wa.me/'+e(WHATSAPP)+'" target="_blank" rel="noopener">WhatsApp</a>'+
+     (LEGAL.email?' · <a href="mailto:'+e(LEGAL.email)+'">'+e(LEGAL.email)+'</a>':'')+'</p>'+
+   '<details><summary>Términos y condiciones</summary>'+
+     '<p><b>Precios y stock.</b> Los precios están en pesos argentinos y los productos son piezas con stock limitado; la compra se confirma por WhatsApp. '+sena+'</p>'+
+     '<p><b>Envíos y entregas.</b> '+envio+'</p>'+
+     '<p><b>Derecho de arrepentimiento.</b> Podés revocar tu compra dentro de los 10 días corridos desde que recibís el producto, sin costo y sin necesidad de registrarte, usando el botón de arrepentimiento de esta página. El producto debe devolverse sin uso y en las mismas condiciones en que lo recibiste.</p>'+
+     '<p><b>Propiedad intelectual.</b> Las fotos, textos, diseños y la marca Solari pertenecen a su titular. No pueden copiarse ni reutilizarse sin autorización por escrito.</p>'+
+     '<p><b>Datos personales.</b> Los datos que me pasás (nombre, dirección, teléfono) se usan solo para gestionar tu pedido y no se comparten con terceros, salvo el correo o punto de entrega. Podés pedir que los modifique o elimine escribiéndome. El titular de los datos puede ejercer el derecho de acceso (Ley 25.326); la AAIP es el órgano de control.</p>'+
+   '</details>'+
+   '<p><a href="https://www.argentina.gob.ar/produccion/defensadelconsumidor" target="_blank" rel="noopener">Defensa de las y los Consumidores. Para reclamos ingresá acá.</a></p>';
+})();
 /* ---- cursor personalizado (solo con mouse) ---- */
 (function(){
   if(!matchMedia("(hover:hover) and (pointer:fine)").matches) return;
