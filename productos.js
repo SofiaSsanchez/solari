@@ -186,7 +186,8 @@ const PRODUCTS = [
 {"id":"cho11","cat":"chockers","n":"Choker flor","p":null,"s":1,"v":1796522810006},
 {"id":"cho12","cat":"chockers","n":"Choker hoja de afeitar","p":null,"s":1,"v":1796522861800},
 {"id":"cad21","cat":"cadenitas","n":"Cadenita espada con corazón","p":null,"s":2,"v":1796523075347},
-{"id":"cad22","cat":"cadenitas","n":"Cadenita corazón verde","p":null,"s":1,"v":1796523162026}
+{"id":"cad22","cat":"cadenitas","n":"Cadenita corazón verde","p":null,"s":1,"v":1796523162026},
+{"id":"cad23","cat":"cadenitas","n":"Cadenita camafeo negro de murciélago","p":null,"s":1,"v":1796523969315}
 ];
 /* ============================================= */
 const CATS = [
@@ -238,7 +239,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
