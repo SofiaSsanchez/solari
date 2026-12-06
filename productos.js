@@ -109,7 +109,8 @@ const PRODUCTS = [
 {"id":"aro13","cat":"aros","n":"Aros corazón de espinas","p":null,"s":4,"v":1796411695500},
 {"id":"aro14","cat":"aros","n":"Aros estrella","p":null,"s":1,"v":1796411699468},
 {"id":"aro15","cat":"aros","n":"Aros alas","p":null,"s":1,"v":1796411704887},
-{"id":"aro17","cat":"aros","n":"Aros hojita de afeitar","p":null,"s":1,"v":1796411725590},
+{"id":"aro17","cat":"aros","n":"Aros navaja chicas","p":null,"s":1,"v":1796411725590},
+{"id":"aro32","cat":"aros","n":"Aros navaja grande","p":null,"s":1,"v":1796523700108},
 {"id":"aro18","cat":"aros","n":"Aros calavera con corona","p":null,"s":1,"v":1796411732638},
 {"id":"aro19","cat":"aros","n":"Aros con piedra roja","p":null,"s":4,"v":1796411736846},
 {"id":"aro20","cat":"aros","n":"Aros daga","p":null,"s":0,"v":1796411740977},
@@ -117,6 +118,7 @@ const PRODUCTS = [
 {"id":"aro28","cat":"aros","n":"Aros ouija","p":null,"s":1,"v":1796523462738},
 {"id":"aro22","cat":"aros","n":"Aros telaraña","p":null,"s":0,"v":1796411751016},
 {"id":"aro23","cat":"aros","n":"Aros fueguito","p":null,"s":2,"v":1796411759138},
+{"id":"aro31","cat":"aros","n":"Aros nudo de bruja","p":null,"s":1,"v":1796523664683},
 {"id":"aro24","cat":"aros","n":"Aros cruz","p":null,"s":1,"v":1796411762696},
 {"id":"aro30","cat":"aros","n":"Aros espadas finas","p":null,"s":2,"v":1796523604071},
 {"id":"aro29","cat":"aros","n":"Aros espada","p":null,"s":2,"v":1796523579932},
@@ -236,7 +238,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
