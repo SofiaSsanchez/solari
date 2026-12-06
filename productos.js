@@ -71,8 +71,8 @@ const PRODUCTS = [
 {"id":"cad14","cat":"cadenitas","n":"Cadenita murciélago negro","p":null,"s":1,"v":1796421490271,"med":"Cadena de 45 cm","desc":"Cadena de acero quirúrgico"},
 {"id":"cad15","cat":"cadenitas","n":"Cadenita polilla","p":null,"s":2,"v":1796415907985,"desc":"Cadena de acero quirúrgico"},
 {"id":"cad16","cat":"cadenitas","n":"Cadenita cruz filigrana","p":null,"s":2,"v":1796421499691,"med":"Cadena de 50 cm","desc":"Cadena de acero quirúrgico"},
-{"id":"cad17","cat":"cadenitas","n":"Cadenita estrella con corazón negro","p":null,"s":5,"v":1796421511513,"med":"Cadena de 50 cm","desc":"Cadena de acero quirúrgico"},
-{"id":"cad18","cat":"cadenitas","n":"Cadenita estrella con corazón rojo","p":null,"s":3,"v":1796415920149,"desc":"Cadena de acero quirúrgico"},
+{"id":"cad17","cat":"cadenitas","n":"Cadenita destello con corazón negro","p":null,"s":5,"v":1796421511513,"med":"Cadena de 50 cm","desc":"Cadena de acero quirúrgico"},
+{"id":"cad18","cat":"cadenitas","n":"Cadenita destello con corazón rojo","p":null,"s":3,"v":1796415920149,"desc":"Cadena de acero quirúrgico"},
 {"id":"cad19","cat":"cadenitas","n":"Cadenita corazón de espinas negro","p":null,"s":4,"v":1796421515982,"med":"Cadena de 45 cm","desc":"Cadena de acero quirúrgico"},
 {"id":"cad20","cat":"cadenitas","n":"Cadenita colgante catedral gótica","p":null,"s":3,"v":1796421521761,"med":"Cadena de 50 cm","desc":"Cadena de acero quirúrgico"},
 {"id":"col20","cat":"collares","n":"Collar murciélago rojo con cadenas","p":null,"s":2,"v":1796403853472,"fotos":["col20_mx98h4b43e.jpg"]},
@@ -156,7 +156,7 @@ const PRODUCTS = [
 {"id":"ani15","cat":"anillos","n":"Anillo corazón trenzado","p":5000,"s":1,"desc":"Talle 17"},
 {"id":"ani19","cat":"anillos","n":"Anillo dorado negro con strass","p":5000,"s":1,"desc":"Regulable"},
 {"id":"hil02","cat":"hilo","n":"Collar hilo cruz filigrana","p":null,"s":1,"v":1794103638909},
-{"id":"hil03","cat":"hilo","n":"Collar hilo cruz filigrana piedra negra","p":null,"s":1,"v":1794103697013},
+{"id":"hil03","cat":"hilo","n":"Collar hilo destello con corazón rojo","p":null,"s":1,"v":1796522285565},
 {"id":"hil04","cat":"hilo","n":"Collar hilo corazón negro ","p":null,"s":1,"v":1794103922322},
 {"id":"hil05","cat":"hilo","n":"Collar hilo corazón negro con rayos","p":null,"s":1,"v":1794104021458},
 {"id":"cho08","cat":"collares","n":"Collar corazón negro con cadenas","p":null,"s":1,"v":1796403964491,"fotos":["cho08_mx98l1oogc.jpg"]},
@@ -225,7 +225,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
