@@ -130,7 +130,7 @@ const PRODUCTS = [
 {"id":"aro01","cat":"aros","n":"Aros fantasmitas blancos","p":null,"s":0,"off":true},
 {"id":"pul02","cat":"pulseras","n":"Pulsera con corazón","p":5000,"s":1,"v":1796412137474,"fotos":["pul02_mw5iqjuqaw.jpg"]},
 {"id":"pul05","cat":"pulseras","n":"Pulsera de malla","p":null,"s":1,"v":1796416304693},
-{"id":"pul01","cat":"pulseras","n":"Pulsera de hojitas de afeitar","p":5000,"s":1,"v":1796416367631,"fotos":["pul01_mw5iq9a6z6.jpg"]},
+{"id":"pul01","cat":"pulseras","n":"Pulsera de hojitas de afeitar","p":5000,"s":1,"v":1796416367631},
 {"id":"pul03","cat":"pulseras","n":"Pulsera de bolitas con corazones de colores","p":5000,"s":1,"v":1796412140719},
 {"id":"pul04","cat":"pulseras","n":"Pulsera dorada con esqueleto","p":5000,"s":1,"v":1796412143786,"desc":"Dije de acero quirúrgico"},
 {"id":"lla01","cat":"llaveros","n":"Llavero flor","p":10000,"s":1,"v":1796402334026},
@@ -239,7 +239,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
