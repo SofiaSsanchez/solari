@@ -74,20 +74,21 @@ const PRODUCTS = [
 {"id":"cad17","cat":"cadenitas","n":"Cadenita destello con corazón negro","p":null,"s":5,"v":1796421511513,"med":"Cadena de 50 cm","desc":"Cadena de acero quirúrgico"},
 {"id":"cad18","cat":"cadenitas","n":"Cadenita destello con corazón rojo","p":null,"s":3,"v":1796415920149,"desc":"Cadena de acero quirúrgico"},
 {"id":"cad19","cat":"cadenitas","n":"Cadenita corazón de espinas negro","p":null,"s":4,"v":1796421515982,"med":"Cadena de 45 cm","desc":"Cadena de acero quirúrgico"},
-{"id":"cad20","cat":"cadenitas","n":"Cadenita colgante catedral gótica","p":null,"s":3,"v":1796421521761,"med":"Cadena de 50 cm","desc":"Cadena de acero quirúrgico"},
+{"id":"cad20","cat":"cadenitas","n":"Cadenita catedral gótica","p":null,"s":3,"v":1796421521761,"med":"Cadena de 50 cm","desc":"Cadena de acero quirúrgico"},
 {"id":"col20","cat":"collares","n":"Collar murciélago rojo con cadenas","p":null,"s":2,"v":1796403853472,"fotos":["col20_mx98h4b43e.jpg"]},
 {"id":"col04","cat":"collares","n":"Collar de malla con corazón rojo","p":null,"s":3,"v":1796403905260,"fotos":["col04_mx98ih52de.jpg"]},
 {"id":"col03","cat":"collares","n":"Collar corazón de espinas con púas","p":null,"s":3,"v":1796407622027,"fotos":["col03_mx9apzfb1u.jpg"]},
 {"id":"col07","cat":"collares","n":"Collar cadenas con gotas rojas","p":null,"s":3,"v":1796403061099,"fotos":["col07_mx9806cajp.jpg"]},
 {"id":"col27","cat":"collares","n":"Collar espinas","p":null,"s":1,"v":1796408169258,"fotos":["col27_mx9b1wsocj.jpg","col27_mx9b2ap53c.jpg"]},
 {"id":"col08","cat":"collares","n":"Collar rosas con cadenas","p":null,"s":8,"v":1796403222638,"fotos":["col08_mx983p092d.jpg","col08_mx983xr375.jpg"]},
-{"id":"col05","cat":"collares","n":"Collar corazón negro con púas","p":null,"s":1,"v":1794002198167,"fotos":["col05_mw5ilda4x9.jpg"]},
+{"id":"col05","cat":"collares","n":"Collar corazón negro con púas","p":null,"s":1,"v":1796523205790,"fotos":["col05_mw5ilda4x9.jpg"]},
 {"id":"col09","cat":"collares","n":"Collar corazón violeta con cruz y púas","p":null,"s":0,"v":1796403322710,"fotos":["col09_mx985usaxq.jpg"]},
 {"id":"col10","cat":"collares","n":"Collar araña con piedra roja","p":17000,"s":1,"v":1796403367776,"fotos":["col10_mx9879ixiu.jpg"],"off":true},
 {"id":"col11","cat":"collares","n":"Collar fino de gotas rojas","p":null,"s":3,"v":1796403411741,"fotos":["col11_mx987obcgw.jpg"]},
+{"id":"col30","cat":"collares","n":"Collar corazón negro con alitas","p":null,"s":1,"v":1796522534865},
 {"id":"col13","cat":"collares","n":"Collar corazón bordó con alitas","p":null,"s":2,"v":1796403442585,"fotos":["col13_mx988gyl3y.jpg"]},
-{"id":"col14","cat":"collares","n":"Collar cruz roja con perlas negras","p":null,"s":1,"v":1796403686572,"fotos":["col14_mx98dnugl2.jpg","col14_mx9b367v2t.jpg","col14_mx9b3bbe14.jpg"]},
 {"id":"col15","cat":"collares","n":"Collar corazón rojo con alitas","p":null,"s":1,"v":1796403515558,"fotos":["col15_mx989vzgps.jpg"]},
+{"id":"col14","cat":"collares","n":"Collar cruz roja con perlas negras","p":null,"s":1,"v":1796403686572,"fotos":["col14_mx98dnugl2.jpg","col14_mx9b367v2t.jpg","col14_mx9b3bbe14.jpg"]},
 {"id":"col16","cat":"collares","n":"Collar corazón con alitas y gotas","p":null,"s":1,"v":1796403625362,"fotos":["col16_mx98cacs28.jpg"]},
 {"id":"col17","cat":"collares","n":"Collar polilla","p":null,"s":2},
 {"id":"col19","cat":"collares","n":"Collar cruz con piedra roja","p":null,"s":2,"v":1796403808908,"fotos":["col19_mx98g69wts.jpg"]},
@@ -173,7 +174,13 @@ const PRODUCTS = [
 {"id":"col18","cat":"collares","n":"Collar camafeo negro de polilla","p":22000,"s":1,"v":1796407866368,"fotos":["col18_mx9avi8jrx.jpg","col18_mx9avk5c5p.jpg"]},
 {"id":"col22","cat":"collares","n":"Collar conector tribal","p":22000,"s":4,"v":1796407813015,"desc":"Dije de acero quirúrgico","fotos":["col22_mx98r73hz9.jpg","col22_mx9au4vdvq.jpg"]},
 {"id":"col21","cat":"collares","n":"collar cruz roja con púas","p":22000,"s":1,"v":1796407732731,"desc":"Púas de acero quirúrgico","fotos":["col21_mx9asq1dsi.jpg","col21_mx9astsgl1.jpg","col21_mx9b6mghyz.jpg"]},
-{"id":"pul06","cat":"pulseras","n":"Pulsera dorada con ouija con gatitos","p":null,"s":1,"v":1796522110958}
+{"id":"pul06","cat":"pulseras","n":"Pulsera dorada con ouija con gatitos","p":null,"s":1,"v":1796522110958},
+{"id":"cho09","cat":"chockers","n":"Choker luna creciente con gatito","p":null,"s":2,"v":1796522771509},
+{"id":"cho10","cat":"chockers","n":"Choker nudo de bruja","p":null,"s":1,"v":1796522789876},
+{"id":"cho11","cat":"chockers","n":"Choker flor","p":null,"s":1,"v":1796522810006},
+{"id":"cho12","cat":"chockers","n":"Choker hoja de afeitar","p":null,"s":1,"v":1796522861800},
+{"id":"cad21","cat":"cadenitas","n":"Cadenita espada con corazón","p":null,"s":2,"v":1796523075347},
+{"id":"cad22","cat":"cadenitas","n":"Cadenita corazón verde","p":null,"s":1,"v":1796523162026}
 ];
 /* ============================================= */
 const CATS = [
@@ -225,7 +232,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
