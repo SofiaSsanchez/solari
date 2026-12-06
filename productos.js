@@ -47,14 +47,14 @@ const PUNTOS = [
    {"id":"cho01","cat":"chockers","n":"Choker cruz gótica roja","p":null,"s":1,"fotos":["cho01_2.jpg","cho01_3.jpg"],"desc":"Escribí acá la descripción.","med":"Medidas"},
 */
 const PRODUCTS = [
-{"id":"hil01","cat":"hilo","n":"collar hilo catedral gótica","p":null,"s":1,"v":1794103132409},
-{"id":"cho02","cat":"chockers","n":"Choker luna creciente","p":8000,"s":1,"v":1796421430460},
-{"id":"cho03","cat":"chockers","n":"Choker corazón de púas","p":8000,"s":1,"v":1796421435381},
-{"id":"cho04","cat":"chockers","n":"Choker Saturno","p":8000,"s":1,"v":1796421439791},
-{"id":"cho05","cat":"chockers","n":"Choker corazón negro con rayos","p":8000,"s":1,"v":1796421443020},
-{"id":"cho06","cat":"chockers","n":"Choker araña","p":8000,"s":1,"v":1796421447878},
-{"id":"cho07","cat":"chockers","n":"Choker telaraña","p":8000,"s":1,"v":1796421453787},
-{"id":"cho01","cat":"chockers","n":"Choker cruz gótica roja","p":8000,"s":1,"v":1796402373683,"off":true},
+{"id":"hil01","cat":"hilo","n":"Collar hilo catedral gótica","p":null,"s":1,"v":1794103132409},
+{"id":"cho02","cat":"chockers","n":"Choker luna creciente","p":null,"s":1,"v":1796421430460},
+{"id":"cho03","cat":"chockers","n":"Choker corazón de púas","p":null,"s":1,"v":1796421435381},
+{"id":"cho04","cat":"chockers","n":"Choker Saturno","p":null,"s":1,"v":1796421439791},
+{"id":"cho05","cat":"chockers","n":"Choker corazón negro con rayos","p":null,"s":1,"v":1796421443020},
+{"id":"cho06","cat":"chockers","n":"Choker araña","p":null,"s":1,"v":1796421447878},
+{"id":"cho07","cat":"chockers","n":"Choker telaraña","p":null,"s":1,"v":1796421453787},
+{"id":"cho01","cat":"chockers","n":"Choker cruz gótica roja","p":null,"s":1,"v":1796402373683,"off":true},
 {"id":"cad06","cat":"cadenitas","n":"Cadenita cruz filigrana piedra negra","p":null,"s":2,"v":1796402635605,"med":"Cadena de 50 cm","desc":"Cadena de acero quirúrgico"},
 {"id":"cad01","cat":"cadenitas","n":"Cadenita corazón de espinas rojo","p":null,"s":2,"v":1796402577486,"med":"Cadena de 45 cm","desc":"Cadena de acero quirúrgico"},
 {"id":"cad02","cat":"cadenitas","n":"Cadenita cruz gótica roja","p":null,"s":0,"v":1796402589851,"off":true,"desc":"Cadena de acero quirúrgico"},
@@ -155,10 +155,10 @@ const PRODUCTS = [
 {"id":"ani11","cat":"anillos","n":"Anillo hueso","p":5000,"s":1,"desc":"Talle 17"},
 {"id":"ani15","cat":"anillos","n":"Anillo corazón trenzado","p":5000,"s":1,"desc":"Talle 17"},
 {"id":"ani19","cat":"anillos","n":"Anillo dorado negro con strass","p":5000,"s":1,"desc":"Regulable"},
-{"id":"hil02","cat":"hilo","n":"collar hilo cruz negra","p":null,"s":1,"v":1794103638909},
-{"id":"hil03","cat":"hilo","n":"collar hilo negro destello","p":null,"s":1,"v":1794103697013},
-{"id":"hil04","cat":"hilo","n":"collar hilo corazón negro ","p":null,"s":1,"v":1794103922322},
-{"id":"hil05","cat":"hilo","n":"collar hilo corazón negro con rayos","p":null,"s":1,"v":1794104021458},
+{"id":"hil02","cat":"hilo","n":"Collar hilo cruz filigrana","p":null,"s":1,"v":1794103638909},
+{"id":"hil03","cat":"hilo","n":"Collar hilo cruz filigrana piedra negra","p":null,"s":1,"v":1794103697013},
+{"id":"hil04","cat":"hilo","n":"Collar hilo corazón negro ","p":null,"s":1,"v":1794103922322},
+{"id":"hil05","cat":"hilo","n":"Collar hilo corazón negro con rayos","p":null,"s":1,"v":1794104021458},
 {"id":"cho08","cat":"collares","n":"Collar corazón negro con cadenas","p":null,"s":1,"v":1796403964491,"fotos":["cho08_mx98l1oogc.jpg"]},
 {"id":"col23","cat":"collares","n":"Corazón de sangre","p":null,"s":1,"v":1796404466396,"fotos":["col23_mx98ub52wm.jpg"]},
 {"id":"col24","cat":"collares","n":"Collar corazón negro con perlas","p":null,"s":3,"v":1796404700739,"fotos":["col24_mx98zglhcv.jpg","col24_mx993mb70u.jpg"]},
@@ -172,7 +172,8 @@ const PRODUCTS = [
 {"id":"col26","cat":"collares","n":"Collar vampiro","p":22000,"s":2,"v":1796408109450},
 {"id":"col18","cat":"collares","n":"Collar camafeo negro de polilla","p":22000,"s":1,"v":1796407866368,"fotos":["col18_mx9avi8jrx.jpg","col18_mx9avk5c5p.jpg"]},
 {"id":"col22","cat":"collares","n":"Collar conector tribal","p":22000,"s":4,"v":1796407813015,"desc":"Dije de acero quirúrgico","fotos":["col22_mx98r73hz9.jpg","col22_mx9au4vdvq.jpg"]},
-{"id":"col21","cat":"collares","n":"collar cruz roja con púas","p":22000,"s":1,"v":1796407732731,"desc":"Púas de acero quirúrgico","fotos":["col21_mx9asq1dsi.jpg","col21_mx9astsgl1.jpg","col21_mx9b6mghyz.jpg"]}
+{"id":"col21","cat":"collares","n":"collar cruz roja con púas","p":22000,"s":1,"v":1796407732731,"desc":"Púas de acero quirúrgico","fotos":["col21_mx9asq1dsi.jpg","col21_mx9astsgl1.jpg","col21_mx9b6mghyz.jpg"]},
+{"id":"pul06","cat":"pulseras","n":"Pulsera dorada con ouija con gatitos","p":null,"s":1,"v":1796522110958}
 ];
 /* ============================================= */
 const CATS = [
@@ -224,7 +225,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
