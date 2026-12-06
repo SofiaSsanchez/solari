@@ -162,7 +162,7 @@ const PRODUCTS = [
 {"id":"ani11","cat":"anillos","n":"Anillo hueso","p":5000,"s":1,"desc":"Talle 17"},
 {"id":"ani15","cat":"anillos","n":"Anillo corazón trenzado","p":5000,"s":1,"desc":"Talle 17"},
 {"id":"ani19","cat":"anillos","n":"Anillo dorado negro con strass","p":5000,"s":1,"desc":"Regulable"},
-{"id":"hil02","cat":"hilo","n":"Collar hilo cruz filigrana","p":null,"s":1,"v":1794103638909},
+{"id":"hil02","cat":"hilo","n":"Collar hilo cruz filigrana","p":null,"s":1,"v":1796524080747},
 {"id":"hil03","cat":"hilo","n":"Collar hilo destello con corazón rojo","p":null,"s":1,"v":1796522285565},
 {"id":"hil04","cat":"hilo","n":"Collar hilo corazón negro ","p":null,"s":1,"v":1794103922322},
 {"id":"hil05","cat":"hilo","n":"Collar hilo corazón negro con rayos","p":null,"s":1,"v":1794104021458},
@@ -239,7 +239,7 @@ const CATS = [
   "d": "de acero quirúrgico"
  }
 ];
-const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
+const TIENDA_ABIERTA = true;   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada   // true = abierta · false = cerrada
 const CIERRE_TITULO = "Tienda cerrada por el momento";
 const CIERRE_TEXTO = "Por ahora no estoy tomando pedidos. Mientras tanto, mirá algunas de mis piezas y seguime en Instagram para enterarte cuándo vuelvo a abrir.";
 const CIERRE_REABRE = "";
