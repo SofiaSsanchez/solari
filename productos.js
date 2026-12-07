@@ -90,7 +90,7 @@ const PRODUCTS = [
 {"id":"col15","cat":"collares","n":"Collar corazón rojo con alitas","p":null,"s":1,"v":1796403515558,"fotos":["col15_mx989vzgps.jpg"]},
 {"id":"col14","cat":"collares","n":"Collar cruz roja con perlas negras","p":null,"s":1,"v":1796403686572,"fotos":["col14_mx98dnugl2.jpg","col14_mx9b367v2t.jpg","col14_mx9b3bbe14.jpg"]},
 {"id":"col16","cat":"collares","n":"Collar corazón con alitas y gotas","p":null,"s":1,"v":1796403625362,"fotos":["col16_mx98cacs28.jpg"]},
-{"id":"col17","cat":"collares","n":"Collar polilla","p":null,"s":2},
+{"id":"col17","cat":"collares","n":"Collar polilla","p":null,"s":2,"v":1796656389804},
 {"id":"col19","cat":"collares","n":"Collar cruz con piedra roja","p":null,"s":2,"v":1796403808908,"fotos":["col19_mx98g69wts.jpg"]},
 {"id":"pie01","cat":"piedras","n":"Collar de perlas con cruz","p":8000,"s":1,"v":1796408958596,"fotos":["pie01_mx9biknnir.jpg"]},
 {"id":"pie02","cat":"piedras","n":"Collar de perlas con Saturno","p":8000,"s":1,"v":1796408928301,"fotos":["pie02_mx9bhx0kpm.jpg"]},
