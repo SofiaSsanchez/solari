@@ -219,10 +219,10 @@ footer .legal details p{margin:10px 0 0;color:var(--tx)}
 @media(min-width:900px){.tiles{--n:3;max-width:480px}}
 </style></head><body>
 <div id="bgfx"><div class="fog f1"></div><div class="fog f2"></div><div class="fog f3"></div><canvas id="dust"></canvas><img class="bgo o1" data-d="vid" alt=""><img class="bgo o2" data-d="cruz" alt=""><img class="bgo o3" data-d="fil" alt=""></div>
-<header><img class="hsun" data-d="sol" alt="Solari" onclick="go('inicio')"><h1 onclick="go('inicio')" style="cursor:pointer">SOLARI</h1><p>Gothic Jewelry</p><img class="flor" data-d="flor" alt=""></header>
+<header><img class="hsun" data-d="sol" alt="Solari" onclick="go('inicio')"><h1 onclick="go('inicio')" style="cursor:pointer">SOLARI</h1><p>Joyeria gótica · La Plata</p><img class="flor" data-d="flor" alt=""></header>
 <nav id="nav"></nav>
 <main id="main"></main>
-<footer><img class="flor" data-d="flor" alt=""><img class="fsun" data-d="sol" alt=""><p>SOLARI</p><span>Gothic Jewelry · La Plata</span>
+<footer><img class="flor" data-d="flor" alt=""><img class="fsun" data-d="sol" alt=""><p>SOLARI</p><span>Joyeria gótica · La Plata</span>
 <div class="fig"><h4>¿Querés conocer más?</h4><div class="fp">Seguime en Instagram y mirá más de Solari</div><a class="btn cta igb" href="https://www.instagram.com/solari.sl/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>@solari.sl</a></div>
 <a id="fwa" target="_blank" rel="noopener">Escribime por WhatsApp</a>
 <div class="legal" id="legal"></div></footer>
@@ -289,8 +289,8 @@ function home(){
 
   if(SENA_PCT>0) pasos.push([`Señá el ${SENA_PCT}% para reservar`,`La seña es obligatoria: es la que reserva tus productos. Cuando te confirme el stock, coordinamos cómo abonarla.`]);
   const tiles=CATS.map(c=>{const f=PRODUCTS.find(p=>p.cat===c.k&&!p.off); return f?`<button class="tile" onclick="go('${c.k}')"><img src="${IMG[f.id]}" alt=""><span>${c.t}</span></button>`:"";}).join("");
-  return `<section class="hero"><div class="sunwrap"><img src="${D.logo}" alt="Solari Gothic Jewelry"></div><h2 class="serif">Te doy la bienvenida</h2>
-    <p>Acá vas a encontrar todo mi stock disponible: chockers, cadenitas, collares, aros, pulseras, llaveros y anillos. Armá tu carrito y terminamos la compra por WhatsApp.</p>
+  return `<section class="hero"><div class="sunwrap"><img src="${D.logo}" alt="Solari joyeria gotica"></div><h2 class="serif">Te doy la bienvenida</h2>
+    <p>Acá vas a encontrar accesorios únicos y exclusivos: chockers, cadenitas, collares, aros, pulseras, llaveros y anillos. Armá tu carrito y terminamos la compra por WhatsApp.</p>
     ${SENA_PCT>0?`<div class="sena home"><b>Seña obligatoria del ${SENA_PCT}%</b><span>Para reservar tu pedido se abona una seña del ${SENA_PCT}% del total.</span></div>`:""}
     ${ENVIO_NOTA?`<div class="envnote">✦ El envío no está incluido en el precio ✦</div>`:""}
     <button class="btn cta" onclick="go('todo')">Ver el stock</button></section>
